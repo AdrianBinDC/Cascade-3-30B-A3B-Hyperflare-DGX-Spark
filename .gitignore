@@ -1,0 +1,13 @@
+tune/
+logs/
+weights/
+AGENTS.md
+CLAUDE.md
+*.pid
+.env.local
+__pycache__/
+*.py[cod]
+.venv/
+configs/development-publisher.json
+configs/trust.toml
+configs/trust.toml.lock
